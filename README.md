@@ -40,7 +40,7 @@ An AI-driven emergency safety application designed to protect people during crit
 
 ## 🌐 Live Demo
 
-[**Explore Aegis SOS**](https://ai-sos-emergency-app.vercel.app)
+[**Explore SOS**](https://ai-sos-emergency-app.vercel.app)
 
 ## 🎯 Our Mission
 
